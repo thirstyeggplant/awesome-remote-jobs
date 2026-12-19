@@ -29,6 +29,7 @@ Many boards list the same jobs; two or three are enough to follow. "Remote" ofte
 - [Remote Rocketship](https://www.remoterocketship.com) - Remote jobs collected straight from companies' own pages.
 - [4 day week](https://4dayweek.io) - Jobs with a four-day week, many of them remote.
 - [FlexJobs](https://www.flexjobs.com) - Screened remote and flexible jobs; reading the listings needs a paid membership.
+- [JobPup](https://jobpup.com) - Remote jobs sorted by profession, such as nursing, law, medicine and engineering, with the pay shown on each; it earns a referral fee from some of the hiring platforms it links to.
 
 ## General boards with a remote filter
 
